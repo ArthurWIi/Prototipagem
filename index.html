@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agendamento de Consultas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Clínica de Saúde xD </h1>
+        <h2>Agendamento de Consultas</h2>
+
+        <form id="formAgendamento">
+
+            <label>Nome do paciente:</label><br>
+            <input type="text" id="nome"><br><br>
+
+            <label>Especialidade:</label><br>
+            <select id="especialidade">
+                <option value="">Selecione...</option>
+                <option>Nutrição</option>
+                <option>Fisioterapia</option>
+                <option>Terapeuta Ocupacional</option>
+                <option>Fonoaudiologia</option>
+                <option>Neurologia</option>
+            </select><br><br>
+
+            <label>Data:</label><br>
+            <input type="date" id="data"><br><br>
+
+            <label>Horário:</label><br>
+            <input type="radio" name="horario" value="08:00">08:00<br>
+            <input type="radio" name="horario" value="09:00">09:00<br>
+            <input type="radio" name="horario" value="10:00">10:00<br>
+            <input type="radio" name="horario" value="14:00">14:00<br>
+            <input type="radio" name="horario" value="15:00">15:00<br>
+            <input type="radio" name="horario" value="16:00">16:00<br><br>
+
+            <button type="submit">Agendar</button>
+
+        </form>
+
+        <p id="mensagem"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

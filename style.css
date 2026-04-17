@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* IMAGEM DE FUNDO */
+    background-image: url("img/pexels-pavel-danilyuk-6812517.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Caixa branca por cima da imagem */
+.container {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Inputs */
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+/* Botão */
+button {
+    background-color: #2c7be5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1a5edb;
+}
